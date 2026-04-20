@@ -75,18 +75,18 @@ namespace EventDecoratorApp
             }
         }
 
-        public class WeddingDecorator : EventConcrete
-        {
-            public WeddingDecorator(IEvent event1) : base(event1)
-            {
+        //public class WeddingDecorator : EventConcrete
+        //{
+        //    //public WeddingDecorator(IEvent event1) : base(event1)
+        //    //{
 
-            }
-            public override string GetName()
-            {
-                return base.GetName() + "Antonio's wedding" + base.GetSecurity() + "Team 12"
-                    + base.GetCatering() + "Lungi's Catering Service" + base.GetPhotography()
-                    + "Mandy Russell";
-            }
-        }
+        //    //}
+        //    //public override string GetName()
+        //    //{
+        //    //    return base.GetName() + "Antonio's wedding" + base.GetSecurity() + "Team 12"
+        //    //        + base.GetCatering() + "Lungi's Catering Service" + base.GetPhotography()
+        //    //        + "Mandy Russell";
+        //    }
+        //}
     }
 }
